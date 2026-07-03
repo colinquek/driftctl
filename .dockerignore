@@ -3,3 +3,16 @@ Dockerfile
 .cache
 **/*.golden.json
 **/.terraform
+
+# AI Agent directories (excluded from Docker image)
+# Keep in git, exclude from production builds
+.agents/
+.claude/
+.cline/
+.cursor/
+.kanban/
+memory-bank/
+.memory-bank/
+.vscode/
+.github/copilot-instructions.md
+.gitlab-ci.yml
