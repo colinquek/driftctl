@@ -12,7 +12,7 @@
 
 ## Current Status
 
-⚠️ **Maintenance Mode**: The project is in maintenance mode. PR reviews are not guaranteed. Consider forking for significant changes.
+**Maintenance Mode**: The project is in maintenance mode. PR reviews are not guaranteed. Consider forking for significant changes.
 
 ## Key Features
 

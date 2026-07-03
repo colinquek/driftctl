@@ -6,29 +6,29 @@
 
 ### Core Functionality
 
-- ✅ **AWS Provider**: Full support for major services (S3, EC2, IAM, RDS, Lambda, etc.)
-- ✅ **Azure Provider**: Compute, Storage, Network, PostgreSQL, Container Registry
-- ✅ **GitHub Provider**: Repositories, teams, members
-- ✅ **GCP Provider**: Basic resource scanning (via Cloud Asset API)
-- ✅ **Terraform State Reading**: JSON and HCL formats
-- ✅ **Drift Detection**: Comparison engine with middleware filtering
-- ✅ **Multiple Output Formats**: Console (colored), JSON
-- ✅ **Parallel Scanning**: Concurrent resource fetching
-- ✅ **Caching**: LRU cache reduces API calls
+- **AWS Provider**: Full support for major services (S3, EC2, IAM, RDS, Lambda, etc.)
+- **Azure Provider**: Compute, Storage, Network, PostgreSQL, Container Registry
+- **GitHub Provider**: Repositories, teams, members
+- **GCP Provider**: Basic resource scanning (via Cloud Asset API)
+- **Terraform State Reading**: JSON and HCL formats
+- **Drift Detection**: Comparison engine with middleware filtering
+- **Multiple Output Formats**: Console (colored), JSON
+- **Parallel Scanning**: Concurrent resource fetching
+- **Caching**: LRU cache reduces API calls
 
 ### Testing
 
-- ✅ **Unit Tests**: Comprehensive coverage with mockery
-- ✅ **Golden File Testing**: Pattern-based assertions
-- ✅ **Acceptance Tests**: Real cloud resources (optional)
-- ✅ **Mock Generation**: Automated via mockery
+- **Unit Tests**: Comprehensive coverage with mockery
+- **Golden File Testing**: Pattern-based assertions
+- **Acceptance Tests**: Real cloud resources (optional)
+- **Mock Generation**: Automated via mockery
 
 ### Build & CI
 
-- ✅ **Cross-Platform**: Linux, macOS, Windows
-- ✅ **Docker Support**: Containerized builds
-- ✅ **Linting**: golangci-lint integration
-- ✅ **Code Formatting**: gofmt enforcement
+- **Cross-Platform**: Linux, macOS, Windows
+- **Docker Support**: Containerized builds
+- **Linting**: golangci-lint integration
+- **Code Formatting**: gofmt enforcement
 
 ## What's Left to Build
 
